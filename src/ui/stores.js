@@ -63,7 +63,7 @@ export const cart = {
                     productId: product.id,
                     title: product.title,
                     price: product.price,
-                    image: product.image,
+                    imageUrl: product.image,
                     quantity,
                 },
             ];
