@@ -2,7 +2,7 @@ import { useToasts } from './stores';
 
 const tones = {
     success: 'bg-slate-900 text-white',
-    error: 'bg-red-600 text-white',
+    danger: 'bg-red-600 text-white',
 };
 
 /** Rendered once by the host Layout; remotes call `toast()` from `host/ui`. */
